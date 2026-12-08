@@ -83,7 +83,6 @@
   footer { border-top:1px solid var(--line); background:#050505; padding:2.5rem 0; color:var(--mut); font-size:.78rem; }
   footer .in { max-width:80rem; margin:0 auto; padding:0 1.5rem; display:flex; flex-wrap:wrap; justify-content:space-between; gap:1rem; }
   footer a { text-decoration:none; margin-left:1.25rem; } footer a:first-child { margin-left:0; } footer a:hover { color:#fff; }
-  #apply-zoho[hidden] { display:none !important; }
   @media (max-width:860px) { dl.facts { grid-template-columns:repeat(2,1fr); } .cards { grid-template-columns:1fr; } nav.links a.hide-m { display:none; } }
   @media (max-width:560px) { dl.facts { grid-template-columns:1fr; } .btn { width:100%; } .hero { padding-top:7rem; } nav.links { gap:1rem; } header.top .btn { display:none; } }
   @media (prefers-reduced-motion:reduce) { * { transition:none !important; scroll-behavior:auto !important; } }
@@ -183,15 +182,14 @@
         <a class="btn btn-ghost" href="/careers/Stellar-Agents-BD-AI-Growth-Internship-JD.pdf" download>Download Job Description</a>
       </div>
 
-      <!-- ZOHO FORM SLOT (OFF) — not live yet.
-           When the Zoho Forms form exists:
-             1. remove the `hidden` attribute from <section id="apply-zoho"> below,
-             2. put the Zoho "permalink" form URL in the iframe src (Zoho Forms → Share → Embed),
-             3. add an "Apply with form" button above that links to #apply-zoho (optional).
-           Until then it stays hidden so nothing placeholder-like is public. -->
-      <section id="apply-zoho" hidden style="margin-top:2rem">
-        <h3 style="font-size:1.1rem;margin-bottom:1rem">Apply with our application form</h3>
-        <iframe title="Application form" src="" style="width:100%;height:1100px;border:0;border-radius:.75rem;background:#fff" loading="lazy"></iframe>
+      <!-- Zoho Forms application form (added alongside the primary LinkedIn route). -->
+      <section id="apply-zoho" style="margin-top:2.5rem;scroll-margin-top:5rem">
+        <h3 style="font-size:1.25rem;font-weight:600;margin-bottom:.4rem">Or apply directly here</h3>
+        <p style="font-size:.9rem;color:#a3a3a3;margin:0 0 1rem">Prefer not to use LinkedIn? Fill in our application form below.</p>
+        <div style="border:1px solid rgba(45,212,191,.35);border-radius:1rem;overflow:hidden;background:#fff">
+          <iframe aria-label="Apply: Business Development &amp; AI Growth Intern (Remote, India) – Stellar Agents" title="Apply: Business Development &amp; AI Growth Intern (Remote, India) – Stellar Agents" frameborder="0" style="display:block;height:1900px;width:100%;border:none;" src="https://forms.zohopublic.in/sharathindya/form/BusinessDevelopmentAIGrowthInternApplication/formperma/nbb3nwL7lHXnV3I5ktzEYNawrMGvNbJZOtu5WJok1Ks" loading="lazy"></iframe>
+        </div>
+        <p style="font-size:.85rem;color:#a3a3a3;margin:.9rem 0 0">Form not loading? <a href="https://forms.zohopublic.in/sharathindya/form/BusinessDevelopmentAIGrowthInternApplication/formperma/nbb3nwL7lHXnV3I5ktzEYNawrMGvNbJZOtu5WJok1Ks" target="_blank" rel="noopener noreferrer" style="color:#d4d4d4;text-decoration:underline;text-underline-offset:4px">Open the application form in a new tab</a>.</p>
       </section>
     </section>
   </div>
