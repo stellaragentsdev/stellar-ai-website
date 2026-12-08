@@ -349,7 +349,56 @@ const CareersPage = () => {
                         </p>
                     </div>
 
-                    <div className="grid gap-8 md:grid-cols-3">
+                    <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-4">
+                        {/* Business Development & AI Growth Internship — standalone page: public/pages/bd-ai-growth-intern.html */}
+                        <div id="bd-ai-growth-internship" className="rounded-2xl cyber-glass p-6 border border-teal-500/40 flex flex-col justify-between">
+                            <div>
+                                <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+                                    <span className="rounded-full bg-teal-500/10 px-3 py-1 text-[11px] font-mono text-neutral-300 border border-teal-500/30">
+                                        Commission Internship
+                                    </span>
+                                    <span className="text-xs font-mono text-[#a3a3a3] flex items-center gap-1">
+                                        <Clock className="h-3.5 w-3.5 text-[#a3a3a3]" /> 3 months, up to 6
+                                    </span>
+                                </div>
+
+                                <h3 className="font-display text-lg font-bold text-[#e5e5e5] mb-2">Business Development & AI Growth Internship</h3>
+                                <p className="text-xs font-mono text-neutral-300 font-bold mb-4">
+                                    10% commission · Now hiring
+                                </p>
+                                <p className="text-xs text-[#a3a3a3] leading-relaxed mb-6">Use AI tools to find leads, run outreach and help close deals for Stellar Agents. Remote, part-time, open to any stream.</p>
+
+                                <div className="border-t border-white/10 pt-4 mb-6">
+                                    <p className="text-[10px] font-mono text-[#a3a3a3] uppercase tracking-wider mb-2">AT A GLANCE:</p>
+                                    <ul className="space-y-1.5">
+                                        {['Fully remote, India', 'Part-time, about 20–25 hours a week', '10 openings · Apply by 22 December 2026', 'Certificate, founder mentorship, possible PPO'].map((fact) => (
+                                            <li key={fact} className="flex items-center gap-2 text-xs text-[#a3a3a3]">
+                                                <Sparkles className="h-3.5 w-3.5 text-neutral-300 shrink-0" />
+                                                <span>{fact}</span>
+                                            </li>
+                                        ))}
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div className="grid gap-3">
+                                <a
+                                    href="/careers/bd-ai-growth-intern"
+                                    className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-teal-400 py-3 text-xs font-bold uppercase tracking-wider text-black hover:bg-teal-300 transition"
+                                >
+                                    <span>View details</span>
+                                </a>
+                                <a
+                                    href="https://www.linkedin.com/jobs/view/4496860625/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-teal-500/10 border border-teal-500/30 py-3 text-xs font-bold uppercase tracking-wider text-neutral-300 hover:bg-teal-300 hover:text-[#e5e5e5] transition"
+                                >
+                                    <span>Apply on LinkedIn</span>
+                                </a>
+                            </div>
+                        </div>
+
                         {INTERNSHIPS_RAW.map((intern) => (
                             <div key={intern.id} className="rounded-2xl cyber-glass p-6 border border-white/10 flex flex-col justify-between">
                                 <div>
