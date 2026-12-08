@@ -340,12 +340,12 @@ const CareersPage = () => {
             <section id="internships" className="py-20 border-t border-white/10 bg-[#050505]">
                 <div className="max-w-7xl mx-auto px-6 lg:px-8">
                     <div className="text-center max-w-3xl mx-auto mb-16">
-                        <span className="eyebrow">EARN WHILE YOU LEARN</span>
+                        <span className="eyebrow">INTERNSHIP OPPORTUNITIES</span>
                         <h2 className="mt-2 section-title">
-                            Paid Startup Internship Program
+                            Startup Internship Program
                         </h2>
                         <p className="mt-4 text-[#a3a3a3] text-sm sm:text-base">
-                            Gain hands-on experience on live client agentic pipelines with dedicated 1-on-1 mentorship and monthly stipends.
+                            Explore our internship roles. Each role lists its own duration, work setup and compensation.
                         </p>
                     </div>
 
