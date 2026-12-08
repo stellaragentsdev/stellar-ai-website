@@ -2,6 +2,13 @@
   RewriteEngine On
   RewriteBase /
   RewriteRule ^index\.html$ - [L]
+
+  # Standalone internship page + JD PDF. Served from real files (not the SPA shell) so the
+  # og:/twitter: tags are in the raw HTML for LinkedIn's crawler. Kept outside a real /careers/
+  # directory so /careers itself still falls through to the SPA.
+  RewriteRule ^careers/bd-ai-growth-intern/?$ /pages/bd-ai-growth-intern.html [L]
+  RewriteRule ^careers/Stellar-Agents-BD-AI-Growth-Internship-JD\.pdf$ /docs/Stellar-Agents-BD-AI-Growth-Internship-JD.pdf [L]
+
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule . /index.html [L]
